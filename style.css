@@ -1,0 +1,103 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f3f3f3;
+  padding:20px;
+}
+
+.container{
+  max-width:1900px;
+  margin:auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.header-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.top-form,
+.buttons,
+.filters{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+input,
+textarea,
+select{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  text-transform:uppercase;
+}
+
+textarea{
+  width:300px;
+  min-height:70px;
+}
+
+select[multiple]{
+  width:220px;
+  min-height:120px;
+}
+
+button{
+  padding:10px 15px;
+  border:none;
+  background:black;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  opacity:0.8;
+}
+
+.danger{
+  background:red;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:30px;
+}
+
+th,td{
+  border:1px solid #ddd;
+  padding:10px;
+  text-align:center;
+}
+
+th{
+  background:black;
+  color:white;
+}
+
+#myGrid{
+  height:600px;
+  width:100%;
+  margin-bottom:40px;
+}

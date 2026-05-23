@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>INDUSTRY ERP</title>
+
+  <link rel="stylesheet"
+    href="style.css">
+
+  <!-- AG GRID -->
+
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/ag-grid-community/styles/ag-grid.css">
+
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/ag-grid-community/styles/ag-theme-alpine.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/ag-grid-community/dist/ag-grid-community.min.js"></script>
+
+  <!-- XLSX -->
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+
+      <h1>INDUSTRY ERP</h1>
+
+      <div class="header-actions">
+
+        <button onclick="printInvoice()">
+          PRINT ORDER
+        </button>
+
+        <button onclick="deleteOrderByOrderNo()">
+          DELETE ORDER
+        </button>
+
+        <button class="danger"
+          onclick="clearAllData()">
+          DELETE ALL
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MASTER -->
+
+    <datalist id="itemList"></datalist>
+    <datalist id="partyList"></datalist>
+    <datalist id="brandList"></datalist>
+
+
+    <!-- TOP FORM -->
+
+    <div class="top-form">
+
+      <input
+        type="text"
+        id="orderNo"
+        placeholder="ORDER NO"
+        oninput="this.value=this.value.toUpperCase()">
+
+      <input
+        type="date"
+        id="date">
+
+      <input
+        list="partyList"
+        type="text"
+        id="party"
+        placeholder="PARTY"
+        oninput="this.value=this.value.toUpperCase()">
+
+      <input
+        list="brandList"
+        type="text"
+        id="brand"
+        placeholder="BRAND"
+        oninput="this.value=this.value.toUpperCase()">
+
+    </div>
+
+
+    <!-- TABLE -->
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>ITEM</th>
+
+          <th>SIZE</th>
+
+          <th>COLORS</th>
+
+          <th>COLOR/CTN</th>
+
+          <th>ACTION</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="tableBody">
+
+        <tr>
+
+          <td>
+
+            <input
+              list="itemList"
+              class="item"
+              onchange="handleItemChange(this)"
+              oninput="this.value=this.value.toUpperCase()">
+
+          </td>
+
+          <td>
+
+            <input
+              class="size"
+              oninput="this.value=this.value.toUpperCase()">
+
+          </td>
+
+          <td>
+
+            <select
+              class="colorSelect"
+              multiple
+              onchange="addSelectedColors(this)">
+            </select>
+
+          </td>
+
+          <td>
+
+            <textarea
+              class="colors"
+              placeholder="BK/1, WH/2"
+              oninput="this.value=this.value.toUpperCase()"></textarea>
+
+          </td>
+
+          <td>
+
+            <button onclick="removeRow(this)">
+              DELETE
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+      <button onclick="addRow()">
+        ADD ROW
+      </button>
+
+      <button onclick="saveOrder()">
+        SAVE ORDER
+      </button>
+
+      <button onclick="exportOrders()">
+        EXPORT ORDERS
+      </button>
+
+      <button onclick="exportItemSummary()">
+        EXPORT ITEM SUMMARY
+      </button>
+
+      <button onclick="exportItemColorSummary()">
+        EXPORT ITEM + COLOR SUMMARY
+      </button>
+
+    </div>
+
+
+    <!-- FILTER -->
+
+    <div class="filters">
+
+      <input
+        type="text"
+        id="filterItem"
+        placeholder="FILTER ITEM"
+        oninput="this.value=this.value.toUpperCase()">
+
+      <input
+        type="text"
+        id="filterColor"
+        placeholder="FILTER COLOR"
+        oninput="this.value=this.value.toUpperCase()">
+
+      <button onclick="filterData()">
+        SEARCH
+      </button>
+
+      <button onclick="loadAllOrders()">
+        RESET
+      </button>
+
+    </div>
+
+
+    <!-- GRID -->
+
+    <div id="myGrid"
+      class="ag-theme-alpine">
+    </div>
+
+
+    <!-- SUMMARY -->
+
+    <h2>ITEM SUMMARY</h2>
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>ITEM</th>
+
+          <th>SIZE</th>
+
+          <th>TOTAL CTN</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="itemSummary"></tbody>
+
+    </table>
+
+
+    <h2>ITEM + COLOR SUMMARY</h2>
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>ITEM</th>
+
+          <th>SIZE</th>
+
+          <th>COLOR</th>
+
+          <th>TOTAL CTN</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="itemColorSummary"></tbody>
+
+    </table>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

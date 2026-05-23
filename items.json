@@ -1,0 +1,128 @@
+[
+  {
+    "item": "TRUMP-1",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "GRY",
+      "OLIVE",
+      "TAN",
+      "BEIGE-TAN"
+    ]
+  },
+
+  {
+    "item": "TRUMP-2",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "GRY",
+      "OLIVE",
+      "TAN"
+    ]
+  },
+
+  {
+    "item": "RIDER-1",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "TAN",
+      "OLIVE",
+      "NAVY"
+    ]
+  },
+
+  {
+    "item": "RIDER-2",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "TAN",
+      "GRY"
+    ]
+  },
+
+  {
+    "item": "PS-2",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "RED",
+      "BLUE",
+      "GRN"
+    ]
+  },
+
+  {
+    "item": "PS-3",
+    "sizes": [
+      "7X10(L)",
+      "7X10(B)",
+      "2X5(L)",
+      "2X5(B)",
+      "11X1(L)",
+      "11X1(B)",
+      "6X9(L)",
+      "6X9(B)"
+    ],
+    "colors": [
+      "BK",
+      "WH",
+      "RED",
+      "BLUE",
+      "GRN",
+      "YELLOW"
+    ]
+  }
+]
